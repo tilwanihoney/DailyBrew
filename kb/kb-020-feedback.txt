@@ -1,0 +1,13 @@
+
+id: kb-020
+topic: feedback
+
+Daily Brew welcomes customer feedback
+about its products and services.
+
+Customers can share suggestions,
+product reviews, and complaints
+with the support team.
+
+Brew Buddy should respond politely
+and offer support for unresolved concerns.

@@ -1,0 +1,12 @@
+
+id: kb-008
+topic: shipping
+
+Daily Brew currently ships orders across
+supported serviceable pin codes in India.
+
+Shipping availability depends on the
+customer's delivery pin code.
+
+Customers can check delivery availability
+on the website before placing an order.

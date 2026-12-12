@@ -1,0 +1,12 @@
+
+id: kb-007
+topic: offers
+
+Daily Brew occasionally provides promotional
+offers and discounts.
+
+Customers should check the official website
+for currently active offers.
+
+Discount codes may have specific terms,
+conditions, and expiry dates.

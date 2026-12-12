@@ -1,0 +1,49 @@
+
+{
+  "name": "Daily Brew Classic Cold Brew",
+  "subtitle": "200 ml x 6 pack",
+  "price": 540,
+  "mrp": 600,
+  "description": "Smooth and refreshing cold brew coffee.",
+  "benefits": [
+    "Smooth taste",
+    "Ready to drink",
+    "Quality coffee beans"
+  ],
+  "ingredients": "Water, Arabica coffee extract",
+  "serving": [
+    "Shake gently.",
+    "Serve chilled.",
+    "Pour over ice if desired."
+  ],
+  "faqs": [
+    {
+      "question": "How should I store it?",
+      "answer": "Keep refrigerated at 2–6°C."
+    },
+    {
+      "question": "How long does it last after opening?",
+      "answer": "Consume within 7 days."
+    },
+    {
+      "question": "Can I drink it directly?",
+      "answer": "Yes, serve chilled."
+    },
+    {
+      "question": "Does it contain sugar?",
+      "answer": "Check the product label for details."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Aarav",
+      "rating": 5,
+      "comment": "Very refreshing coffee."
+    },
+    {
+      "name": "Priya",
+      "rating": 4,
+      "comment": "Great taste."
+    }
+  ]
+}

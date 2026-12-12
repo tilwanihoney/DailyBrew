@@ -1,0 +1,12 @@
+
+id: kb-012
+topic: grind-size
+
+Cold brew is best prepared using
+coarse-ground coffee.
+
+A coarse grind helps reduce sediment
+and makes straining easier.
+
+Fine-ground coffee may result in a
+cloudy or bitter cold brew.

@@ -1,0 +1,49 @@
+{
+  "id": "hazelnut-cold-brew",
+  "name": "Hazelnut Cold Brew",
+  "size": "200ml × 6",
+  "description": "Smooth and refreshing cold brew coffee.",
+  "price": 570,
+  "mrp": 630,
+  "benefits": [
+    "Smooth cold brew coffee",
+    "Rich hazelnut flavour",
+    "Convenient ready-to-drink bottle"
+  ],
+  "ingredients": [
+    "Coffee",
+    "Water",
+    "Hazelnut flavour"
+  ],
+  "serving": "Serve chilled",
+  "faqs": [
+  {
+    "question": "How should I drink it?",
+    "answer": "Serve chilled for the best taste."
+  },
+  {
+    "question": "Does it contain hazelnut flavour?",
+    "answer": "Yes, it has a rich hazelnut flavour."
+  },
+  {
+    "question": "How should I store it?",
+    "answer": "Keep refrigerated."
+  },
+  {
+    "question": "Is it ready to drink?",
+    "answer": "Yes, it is ready to drink."
+  }
+],
+  "reviews": [
+    {
+      "name": "Customer 1",
+      "rating": 5,
+      "comment": "Smooth and delicious."
+    },
+    {
+      "name": "Customer 2",
+      "rating": 4,
+      "comment": "Nice coffee flavour."
+    }
+  ]
+}

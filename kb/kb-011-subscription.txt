@@ -1,0 +1,11 @@
+
+id: kb-011
+topic: subscription
+
+Daily Brew products are currently available
+for one-time purchases through the website.
+
+For recurring orders or subscription availability,
+customers should check the official website
+or contact the support team.
+

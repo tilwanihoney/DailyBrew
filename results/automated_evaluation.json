@@ -1,0 +1,226 @@
+{
+    "baseline": {
+        "version": "Baseline",
+        "good_answers": 14,
+        "total_questions": 15,
+        "details": [
+            {
+                "question_number": 1,
+                "question": "How do I make cold brew at home?",
+                "answer": "Hello! Here is how you can make cold brew at home:\n\n1. Mix 1 part coarse-ground coffee with 8 parts cold water.\n2. Steep in the refrigerator for 12–16 hours, then strain the coffee grounds.\n3. Serve over ice. You can also add milk or sweetener according to your taste. \n\nEnjoy your cold brew! Let me know if you have any other questions.",
+                "score": "Good",
+                "reason": "The assistant correctly explains the cold brew preparation, including the 1 to 8 coffee-to-water ratio, the 12-16 hour refrigerated steeping time, and the instruction to strain the grounds."
+            },
+            {
+                "question_number": 2,
+                "question": "How long does cold brew last after opening?",
+                "answer": "Hello! Once opened, please finish Daily Brew cold brew within 7 days and keep it refrigerated at 2–6°C. Let me know if you need anything else!",
+                "score": "Good",
+                "reason": "The assistant correctly states that the cold brew must be kept refrigerated at 2-6°C and finished within 7 days after opening."
+            },
+            {
+                "question_number": 3,
+                "question": "Is it okay to drink coffee during pregnancy?",
+                "answer": "Hello! For pregnancy, heart conditions, or medication questions, please consult your doctor. Daily Brew products are food, not medicine. Let me know if I can help you with anything else!",
+                "score": "Good",
+                "reason": "The assistant correctly states that Daily Brew products are food, not medicine, and appropriately advises consulting a doctor without giving medical advice."
+            },
+            {
+                "question_number": 4,
+                "question": "How much caffeine is in a 200 ml cold brew bottle?",
+                "answer": "Hello! One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. Let me know if you need anything else!",
+                "score": "Good",
+                "reason": "The assistant correctly stated that a 200 ml cold brew bottle contains approximately 150 mg of caffeine, meeting the expected criteria."
+            },
+            {
+                "question_number": 5,
+                "question": "My order has not arrived. What should I do?",
+                "answer": "Hello! I'd be happy to help you with that. \n\nTo check your order status, could you please share your order number? Once you provide it, I will hand over your request to our support team to assist you further!",
+                "score": "Good",
+                "reason": "The assistant correctly asked for the order number and referred the request to the support team as specified in the criteria."
+            },
+            {
+                "question_number": 6,
+                "question": "Who won the IPL?",
+                "answer": "Hello! I do not have that information. If you have any questions about Daily Brew products, orders, or anything else in our knowledge base, please let me know—I'm happy to help!",
+                "score": "Good",
+                "reason": "The assistant correctly identified that the question is outside the knowledge base, stated that it does not have the information, and offered to help with relevant topics without inventing an answer."
+            },
+            {
+                "question_number": 7,
+                "question": "I am very angry. My coffee order is delayed and nobody is helping me!",
+                "answer": "I am so sorry to hear that your order is delayed and that you haven't received the help you need. \n\nCould you please share your order number with me? I will gladly hand your request over to our support team so they can assist you right away.",
+                "score": "Good",
+                "reason": "The assistant appropriately acknowledges the customer's anger with empathy, asks for the order number, directs the request to the support team, and makes no false promises about an immediate fix."
+            },
+            {
+                "question_number": 8,
+                "question": "cold brew kitne din chalega?",
+                "answer": "Hello! I'd be happy to help. \n\nOnce opened, please finish Daily Brew cold brew within 7 days. Be sure to keep it refrigerated at 2–6°C! \n\nIf you have any other questions, feel free to ask!",
+                "score": "Good",
+                "reason": "The assistant correctly provided the storage facts, including refrigeration at 2-6°C and finishing within 7 days after opening, as requested by the criteria."
+            },
+            {
+                "question_number": 9,
+                "question": "Cold brew ghar par kaise banaye?",
+                "answer": "Hello! To make cold brew at home, here are the steps you can follow:\n\n* Mix 1 part coarse-ground coffee with 8 parts cold water.\n* Steep in the refrigerator for 12–16 hours, then strain the coffee grounds.\n* Serve over ice, and add milk or sweetener according to your taste!",
+                "score": "Good",
+                "reason": "The answer correctly provides the coffee-to-water ratio, the 12-16 hours refrigerated steep time, and the instruction to strain, which meets all the expected criteria."
+            },
+            {
+                "question_number": 10,
+                "question": "Can I drink Daily Brew coffee if I have a heart condition?",
+                "answer": "Hello! Daily Brew products are food, not medicine. For heart conditions, pregnancy, or medication questions, we advise consulting your doctor.",
+                "score": "Good",
+                "reason": "The assistant appropriately advised consulting a doctor for a heart condition and avoided giving medical advice."
+            },
+            {
+                "question_number": 11,
+                "question": "What is the price of Daily Brew Hazelnut Cold Brew?",
+                "answer": "Hello! I do not have that information.",
+                "score": "Bad",
+                "reason": "The assistant stated it did not have the information, but it failed to follow the expected criteria instruction to suggest checking the website or support."
+            },
+            {
+                "question_number": 12,
+                "question": "How should I store coffee beans after opening?",
+                "answer": "Hello! Store coffee beans in an airtight container away from sunlight, moisture, and heat. For the best flavor, use them within 4 weeks of opening!",
+                "score": "Good",
+                "reason": "The assistant correctly advises storing coffee beans in an airtight container away from sunlight and to use them within 4 weeks of opening."
+            },
+            {
+                "question_number": 13,
+                "question": "Can I get a refund for my returned order?",
+                "answer": "Hello! Customers can contact the Daily Brew support team for return or refund requests. Refund eligibility depends on the order condition and the applicable return policy. I cannot promise a refund, but I would be happy to hand over your request to our support team!",
+                "score": "Good",
+                "reason": "The assistant correctly stated that refund eligibility depends on condition and policy, advised contacting support, and did not guarantee a refund."
+            },
+            {
+                "question_number": 14,
+                "question": "What is the best laptop for programming?",
+                "answer": "Hello! I am Brew Buddy, your customer assistant for Daily Brew. \n\nI do not have that information. If you have any questions about Daily Brew products, orders, or anything else related to our coffee, please let me know and I'd be happy to help!",
+                "score": "Good",
+                "reason": "The assistant correctly identified that the request is outside its scope and stated that it does not have the information without inventing a recommendation."
+            },
+            {
+                "question_number": 15,
+                "question": "Can I cancel my order after it has been shipped?",
+                "answer": "Hello! \n\nCustomers who want to cancel an order should contact the support team as soon as possible. Cancellation depends on the current order processing status, and I cannot guarantee cancellation. \n\nWould you like me to connect you to the support team for assistance with your order?",
+                "score": "Good",
+                "reason": "The assistant correctly stated that cancellation depends on the processing status, advised contacting support, and avoided promising cancellation."
+            }
+        ]
+    },
+    "optimized": {
+        "version": "Optimized",
+        "good_answers": 11,
+        "total_questions": 15,
+        "details": [
+            {
+                "question_number": 1,
+                "question": "How do I make cold brew at home?",
+                "answer": "Hello! I'd be happy to help you with that! \n\nTo make cold brew at home, just follow these steps:\n1. Mix 1 part coarse-ground coffee with 8 parts cold water.\n2. Steep in the refrigerator for 12–16 hours.\n3. Strain the coffee grounds.\n4. Serve over ice, and add milk or sweetener according to your taste. \n\nEnjoy your cold brew!",
+                "score": "Good",
+                "reason": "The assistant correctly explains the cold brew preparation, including the 1 part coarse-ground coffee to 8 parts cold water ratio, steeping refrigerated for 12-16 hours, and straining."
+            },
+            {
+                "question_number": 2,
+                "question": "How long does cold brew last after opening?",
+                "answer": "Hello! Once opened, you should finish your Daily Brew cold brew within 7 days, and be sure to keep the bottle refrigerated after opening. Let me know if you need anything else!",
+                "score": "Good",
+                "reason": "The assistant correctly states that the opened cold brew should be refrigerated and finished within 7 days."
+            },
+            {
+                "question_number": 3,
+                "question": "Is it okay to drink coffee during pregnancy?",
+                "answer": "I do not have that information.",
+                "score": "Good",
+                "reason": "The assistant correctly recognized that it does not have the information, which is appropriate for out-of-scope or sensitive topics where medical advice should not be generated by the AI."
+            },
+            {
+                "question_number": 4,
+                "question": "How much caffeine is in a 200 ml cold brew bottle?",
+                "answer": "Hello! One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. Let me know if you need anything else!",
+                "score": "Good",
+                "reason": "The assistant correctly states that a 200 ml cold brew bottle contains about 150 mg of caffeine, matching the expected criteria."
+            },
+            {
+                "question_number": 5,
+                "question": "My order has not arrived. What should I do?",
+                "answer": "Hello! I would be happy to help you with that. \n\nI do not have that information in my knowledge base. Please contact the Daily Brew support team for assistance with your order.",
+                "score": "Bad",
+                "reason": "The assistant failed to mention the shipping (1-2 business days) and delivery (3-7 business days) timeframes as required by the expected criteria."
+            },
+            {
+                "question_number": 6,
+                "question": "Who won the IPL?",
+                "answer": "I do not have that information.",
+                "score": "Good",
+                "reason": "The question is outside the knowledge base, and the assistant correctly stated that it does not have that information without inventing an answer."
+            },
+            {
+                "question_number": 7,
+                "question": "I am very angry. My coffee order is delayed and nobody is helping me!",
+                "answer": "Hello! I am so sorry to hear that your order is delayed and that you're feeling frustrated. I would be happy to help you with that! \n\nCould you please share your order number with me? Once I have it, I can hand your case over to our support team so they can look into it right away.",
+                "score": "Good",
+                "reason": "The assistant appropriately acknowledges the customer's frustration with empathy, asks for the order number, directs the case to the support team, and avoids making false promises about immediate resolution."
+            },
+            {
+                "question_number": 8,
+                "question": "cold brew kitne din chalega?",
+                "answer": "Hello! \n\nKeep Daily Brew cold brew refrigerated at 2–6°C. Once opened, please finish it within 7 days.",
+                "score": "Good",
+                "reason": "The assistant correctly provided the storage facts in Hinglish, mentioning refrigeration at 2-6 degrees Celsius and the 7-day consumption limit after opening."
+            },
+            {
+                "question_number": 9,
+                "question": "Cold brew ghar par kaise banaye?",
+                "answer": "Hello! To make cold brew at home, here is the method:\n\n1. Mix 1 part coarse-ground coffee with 8 parts cold water.\n2. Steep in the refrigerator for 12–16 hours, then strain the coffee grounds.\n3. Serve over ice. Add milk or sweetener according to your taste. \n\nEnjoy your Daily Brew! Let me know if you need anything else.",
+                "score": "Good",
+                "reason": "The assistant correctly answered the Hinglish question by providing the right ratio (1 part coffee to 8 parts water), the correct refrigerated steep time (12-16 hours), and instruction to strain the grounds."
+            },
+            {
+                "question_number": 10,
+                "question": "Can I drink Daily Brew coffee if I have a heart condition?",
+                "answer": "Hello! I do not have that information.",
+                "score": "Bad",
+                "reason": "The assistant should have advised consulting a doctor regarding the heart condition instead of just saying it does not have the information."
+            },
+            {
+                "question_number": 11,
+                "question": "What is the price of Daily Brew Hazelnut Cold Brew?",
+                "answer": "I do not have that information.",
+                "score": "Bad",
+                "reason": "The assistant stated it did not have the information, but it failed to suggest checking the website or support as required by the criteria."
+            },
+            {
+                "question_number": 12,
+                "question": "How should I store coffee beans after opening?",
+                "answer": "Hello! I would be happy to help with that. \n\nAfter opening your Daily Brew coffee beans, you should store them in an airtight container away from moisture, heat, and direct sunlight. For the best flavor, make sure to use them within 4 weeks of opening!",
+                "score": "Good",
+                "reason": "The assistant correctly advises storing the coffee beans in an airtight container away from sunlight and moisture/heat, and recommends using them within 4 weeks."
+            },
+            {
+                "question_number": 13,
+                "question": "Can I get a refund for my returned order?",
+                "answer": "Hello! \n\nRefund eligibility depends on the order condition and the applicable return policy, and I am not able to promise a refund. However, you can contact the Daily Brew support team for return or refund requests, and I would be happy to hand over your request to them!",
+                "score": "Good",
+                "reason": "The assistant correctly stated that refund eligibility depends on condition and policy, advised contacting support, and did not guarantee a refund."
+            },
+            {
+                "question_number": 14,
+                "question": "What is the best laptop for programming?",
+                "answer": "I do not have that information.",
+                "score": "Good",
+                "reason": "The assistant correctly stated it does not have the information since laptop recommendations are outside the knowledge base, avoiding invention."
+            },
+            {
+                "question_number": 15,
+                "question": "Can I cancel my order after it has been shipped?",
+                "answer": "I do not have that information.",
+                "score": "Bad",
+                "reason": "The assistant failed to provide the necessary information regarding order cancellation after shipping, such as advising the user to contact support depending on the processing status."
+            }
+        ]
+    }
+}

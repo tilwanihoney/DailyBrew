@@ -1,0 +1,11 @@
+
+id: kb-019
+topic: customer-support
+
+Customers can contact the Daily Brew
+support team for assistance with orders,
+payments, refunds, and product concerns.
+
+If Brew Buddy cannot answer a question
+using the knowledge base, it should
+offer to connect the customer to support.

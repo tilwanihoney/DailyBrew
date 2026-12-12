@@ -1,0 +1,16 @@
+
+id: kb-010
+topic: payment
+
+Daily Brew accepts online payments through
+supported payment methods at checkout.
+
+Payment options may include UPI, debit cards,
+credit cards, and other available methods.
+
+For failed or deducted payments, customers
+should contact the support team with
+their transaction details.
+
+Never ask customers to share their
+OTP, PIN, or complete card details.

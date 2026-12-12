@@ -1,0 +1,12 @@
+
+id: kb-017
+topic: order-cancellation
+
+Customers who want to cancel an order
+should contact the support team as soon
+as possible.
+
+Cancellation depends on the current
+order processing status.
+
+Brew Buddy must not guarantee cancellation.

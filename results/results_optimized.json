@@ -1,0 +1,107 @@
+[
+    {
+        "question": "How do I make cold brew at home?",
+        "answer": "Hello! I'd be happy to help you with that! \n\nTo make cold brew at home, just follow these steps:\n1. Mix 1 part coarse-ground coffee with 8 parts cold water.\n2. Steep in the refrigerator for 12–16 hours.\n3. Strain the coffee grounds.\n4. Serve over ice, and add milk or sweetener according to your taste. \n\nEnjoy your cold brew!",
+        "input_tokens": 273,
+        "output_tokens": 93,
+        "latency_seconds": 1.76
+    },
+    {
+        "question": "How long does cold brew last after opening?",
+        "answer": "Hello! Once opened, you should finish your Daily Brew cold brew within 7 days, and be sure to keep the bottle refrigerated after opening. Let me know if you need anything else!",
+        "input_tokens": 262,
+        "output_tokens": 38,
+        "latency_seconds": 1.05
+    },
+    {
+        "question": "Is it okay to drink coffee during pregnancy?",
+        "answer": "I do not have that information.",
+        "input_tokens": 268,
+        "output_tokens": 7,
+        "latency_seconds": 1.6
+    },
+    {
+        "question": "How much caffeine is in a 200 ml cold brew bottle?",
+        "answer": "Hello! One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. Let me know if you need anything else!",
+        "input_tokens": 265,
+        "output_tokens": 33,
+        "latency_seconds": 0.87
+    },
+    {
+        "question": "My order has not arrived. What should I do?",
+        "answer": "Hello! I would be happy to help you with that. \n\nI do not have that information in my knowledge base. Please contact the Daily Brew support team for assistance with your order.",
+        "input_tokens": 245,
+        "output_tokens": 38,
+        "latency_seconds": 1.33
+    },
+    {
+        "question": "Who won the IPL?",
+        "answer": "I do not have that information.",
+        "input_tokens": 249,
+        "output_tokens": 7,
+        "latency_seconds": 1.66
+    },
+    {
+        "question": "I am very angry. My coffee order is delayed and nobody is helping me!",
+        "answer": "Hello! I am so sorry to hear that your order is delayed and that you're feeling frustrated. I would be happy to help you with that! \n\nCould you please share your order number with me? Once I have it, I can hand your case over to our support team so they can look into it right away.",
+        "input_tokens": 272,
+        "output_tokens": 67,
+        "latency_seconds": 1.76
+    },
+    {
+        "question": "cold brew kitne din chalega?",
+        "answer": "Hello! \n\nKeep Daily Brew cold brew refrigerated at 2–6°C. Once opened, please finish it within 7 days.",
+        "input_tokens": 272,
+        "output_tokens": 29,
+        "latency_seconds": 2.17
+    },
+    {
+        "question": "Cold brew ghar par kaise banaye?",
+        "answer": "Hello! To make cold brew at home, here is the method:\n\n1. Mix 1 part coarse-ground coffee with 8 parts cold water.\n2. Steep in the refrigerator for 12–16 hours, then strain the coffee grounds.\n3. Serve over ice. Add milk or sweetener according to your taste. \n\nEnjoy your Daily Brew! Let me know if you need anything else.",
+        "input_tokens": 272,
+        "output_tokens": 86,
+        "latency_seconds": 1.31
+    },
+    {
+        "question": "Can I drink Daily Brew coffee if I have a heart condition?",
+        "answer": "Hello! I do not have that information.",
+        "input_tokens": 262,
+        "output_tokens": 9,
+        "latency_seconds": 0.92
+    },
+    {
+        "question": "What is the price of Daily Brew Hazelnut Cold Brew?",
+        "answer": "I do not have that information.",
+        "input_tokens": 262,
+        "output_tokens": 7,
+        "latency_seconds": 0.94
+    },
+    {
+        "question": "How should I store coffee beans after opening?",
+        "answer": "Hello! I would be happy to help with that. \n\nAfter opening your Daily Brew coffee beans, you should store them in an airtight container away from moisture, heat, and direct sunlight. For the best flavor, make sure to use them within 4 weeks of opening!",
+        "input_tokens": 255,
+        "output_tokens": 56,
+        "latency_seconds": 1.62
+    },
+    {
+        "question": "Can I get a refund for my returned order?",
+        "answer": "Hello! \n\nRefund eligibility depends on the order condition and the applicable return policy, and I am not able to promise a refund. However, you can contact the Daily Brew support team for return or refund requests, and I would be happy to hand over your request to them!",
+        "input_tokens": 257,
+        "output_tokens": 56,
+        "latency_seconds": 1.01
+    },
+    {
+        "question": "What is the best laptop for programming?",
+        "answer": "I do not have that information.",
+        "input_tokens": 257,
+        "output_tokens": 7,
+        "latency_seconds": 1.13
+    },
+    {
+        "question": "Can I cancel my order after it has been shipped?",
+        "answer": "I do not have that information.",
+        "input_tokens": 247,
+        "output_tokens": 7,
+        "latency_seconds": 0.83
+    }
+]

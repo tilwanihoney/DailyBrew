@@ -1,0 +1,16 @@
+{
+    "baseline": {
+        "total_questions": 15,
+        "avg_input_tokens": 1256.2,
+        "avg_output_tokens": 46.27,
+        "avg_latency_seconds": 1.46,
+        "estimated_cost_per_1000_questions_usd": 0.492527
+    },
+    "optimized": {
+        "total_questions": 15,
+        "avg_input_tokens": 261.2,
+        "avg_output_tokens": 36.0,
+        "avg_latency_seconds": 1.33,
+        "estimated_cost_per_1000_questions_usd": 0.16836
+    }
+}

@@ -1,0 +1,12 @@
+
+id: kb-009
+topic: returns
+
+Customers can contact the Daily Brew support
+team for return or refund requests.
+
+Refund eligibility depends on the order
+condition and the applicable return policy.
+
+Brew Buddy should not promise a refund.
+It should hand over the request to support.
